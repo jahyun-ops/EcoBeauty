@@ -1,0 +1,6 @@
+{
+  "name": "EcoBeauty Index — 친환경 코스메틱 통합 환경정보 플랫폼 (POC)",
+  "description": "화장품의 원료부터 폐기까지, 환경 정보를 통합해 보여주는 친환경 코스메틱 통합 환경정보 플랫폼(POC)입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
